@@ -4,6 +4,19 @@
 
 **Author:** Tolentino, Lawrence Dave P.
 
+## Live Demo (try it now)
+
+**URL:** https://aquasphere.up.railway.app/
+
+Use these pre-configured demo accounts to log in and explore the system right away:
+
+| Role | Username | Password |
+| --- | --- | --- |
+| Admin | `admin` | `Adm1n2026!` |
+| User | `Guest` | `Guest2026@` |
+
+> These credentials are intentionally public so recruiters and reviewers can explore the system. They are demo-only accounts — no real user data.
+
 > **Project status:** This is a second-year capstone project (ITST 304). Core features are implemented and deployed. PayMongo digital payment is scaffolded but not active. Known limitations are documented in the system documentation.
 
 > **Regional Coverage:** The system currently covers the area around Region IV-A CALABARZON and does not cater to all places in the Philippines yet. This showcase demonstrates a potentially helpful system for water delivery businesses operating within this region.
@@ -120,17 +133,7 @@ Live app: **https://aquasphere.up.railway.app/**
 
 ## Quick Testing Accounts
 
-For quick testing of the system, you may use the following pre-configured accounts:
-
-**Admin Account:**
-- Username: `admin`
-- Password: `Adm1n2026!`
-
-**User Account:**
-- Username: `Guest`
-- Password: `Guest2026@`
-
-> **Note:** These accounts are for testing purposes only. In a production environment, always use strong, unique credentials and enable OTP verification.
+See the **Live Demo** section near the top of this README for the live URL and demo credentials.
 
 ---
 
